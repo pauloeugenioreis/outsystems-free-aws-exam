@@ -14,7 +14,7 @@ Roteiro para recriar o app **IT Help Desk** no OutSystems Developer Cloud (Perso
 | Portfólio | Portfolio, `9105de2f-3e24-497b-9f7d-17d829c5c1bd` |
 | App | IT Help Desk, `5915cee9-08af-4ec8-a9dd-cc925f7da790` |
 | URL do app | https://personal-bukxiaky-dev.outsystems.app/ITHelpDesk |
-| Revisão publicada | 6 |
+| Revisão publicada | 7 |
 
 ## 1. Pré-requisitos
 
@@ -55,6 +55,8 @@ O app é construído pelo **Mentor** (ferramentas `mentor_*`), um turno por etap
 | 11 | `03-publicar.md` (nota "Fix card layout") | Publish | **sim** (rev 5) |
 | 12 | `08-corrigir-ticket-details.md` | Corrige o erro de Id 0 ao abrir o ticket, o rótulo "Assigned to" e a regra do ResolvedDate | não |
 | 13 | `03-publicar.md` (nota "Fix TicketDetails") | Publish | **sim** (rev 6) |
+| 14 | `09-filtro-status-queue.md` | Filtro Open/All/Resolved/Closed na Ticket Queue e coluna Resolved | não |
+| 15 | `03-publicar.md` (nota "TicketQueue: status filter") | Publish | **sim** (rev 7) |
 
 > Para evitar o problema da etapa 10 logo de saída, acrescente aos prompts das telas: *"use the standard OutSystems UI Card without custom card CSS"*.
 

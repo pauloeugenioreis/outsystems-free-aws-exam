@@ -14,7 +14,7 @@ Roteiro para recriar o app **IT Help Desk** no OutSystems Developer Cloud (Perso
 | Portfólio | Portfolio, `9105de2f-3e24-497b-9f7d-17d829c5c1bd` |
 | App | IT Help Desk, `5915cee9-08af-4ec8-a9dd-cc925f7da790` |
 | URL do app | https://personal-bukxiaky-dev.outsystems.app/ITHelpDesk |
-| Revisão publicada | 4 |
+| Revisão publicada | 6 |
 
 ## 1. Pré-requisitos
 
@@ -51,6 +51,12 @@ O app é construído pelo **Mentor** (ferramentas `mentor_*`), um turno por etap
 | 7 | `03-publicar.md` (nota "Phase 2.2") | Publish | **sim** (rev 3) |
 | 8 | `06-tela-submit-ticket.md` | Tela Submit Ticket e menu | não |
 | 9 | `03-publicar.md` (nota "Phase 2.3") | Publish | **sim** (rev 4) |
+| 10 | `07-corrigir-layout.md` | Corrige os cards em formato de elipse (CSS customizado) | não |
+| 11 | `03-publicar.md` (nota "Fix card layout") | Publish | **sim** (rev 5) |
+| 12 | `08-corrigir-ticket-details.md` | Corrige o erro de Id 0 ao abrir o ticket, o rótulo "Assigned to" e a regra do ResolvedDate | não |
+| 13 | `03-publicar.md` (nota "Fix TicketDetails") | Publish | **sim** (rev 6) |
+
+> Para evitar o problema da etapa 10 logo de saída, acrescente aos prompts das telas: *"use the standard OutSystems UI Card without custom card CSS"*.
 
 Do turno 2 em diante, passe a chave do app em `assetRefs`. Depois de cada publish, confira com `env_app` se a revisão publicada é a esperada.
 
